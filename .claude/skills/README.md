@@ -65,7 +65,9 @@ Run these after the work exists, not before.
 
 Load these when you are designing, not by habit.
 
-- `codebase-design` designs one module's contract and depth.
+- `codebase-design` designs one module's contract and depth. It is our own
+  version, written from citypaul's skill. It uses `mattpocock-skills:codebase-design`
+  for the glossary.
 - `structure-codebase` decides the physical file and package tree.
 - `api-design` covers consumer-facing and versioned contracts.
 - `ubiquitous-language` keeps one glossary as the naming authority.

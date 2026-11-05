@@ -49,6 +49,11 @@ Run these after the work exists, not before.
   model provider. Use it before you ship high-stakes work.
 - `graph-engineering` is the machinery under `panel-review`. Use it directly
   only when you are composing a new multi-skill orchestration.
+- `security-audit` finds vulnerabilities that cross a real trust boundary. It
+  gives guidance by default. It runs the full six-phase audit only when you ask
+  for a codebase audit, a pen test or report files. The full audit writes to
+  `~/security-audit-skill/<repo-name>/run-<N>` and needs Node.js for its
+  validators. Source: cloudflare/security-audit-skill.
 
 ## Working with existing code
 

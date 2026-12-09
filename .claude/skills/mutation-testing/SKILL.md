@@ -5,6 +5,8 @@ description: Set up and run mutation testing with Stryker, including full-projec
 
 # Mutation Testing
 
+Some skills that this file names may not be installed. Use a named skill only where it is installed. Otherwise do that step yourself with the same intent.
+
 For writing good tests (factories, behavior-driven patterns), load the `testing` skill. This skill focuses on verifying test effectiveness.
 
 Mutation testing answers the question: **"Are my tests actually catching bugs?"**

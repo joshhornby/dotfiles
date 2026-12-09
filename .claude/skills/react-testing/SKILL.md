@@ -5,6 +5,8 @@ description: React component testing patterns including components, hooks, conte
 
 # React Testing
 
+Some skills that this file names may not be installed. Use a named skill only where it is installed. Otherwise take the base Vitest Browser Mode config from the project.
+
 For general UI testing patterns (queries, events, async, accessibility, MSW), load the `front-end-testing` skill. For TDD workflow, load the `tdd` skill.
 
 For flow logic driving the component, load `xstate`: the machine is tested headlessly and the component test touches only the DOM, so a component test must never assert machine state. If the component under test holds a `submitting`/`isLoading` flag in `useState`, that is the signal the flow escaped its machine — `xstate` owns that call. For performance changes to the same code, load `react-performance`, whose rule is that behaviour tests stay unchanged and green.

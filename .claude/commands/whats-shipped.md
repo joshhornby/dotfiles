@@ -76,7 +76,7 @@ Start with:
 
 # Product update — [date range]
 
-Then give a **2–4 sentence executive summary** of the most important progress during the week.
+Then give a short **executive summary** of the most important progress during the week.
 
 Then:
 
@@ -86,7 +86,7 @@ For each meaningful product change use:
 
 ### [Short product-focused title]
 
-1–3 sentences covering:
+A few sentences covering:
 
 * **What changed**
 * **Who it affects**
@@ -94,13 +94,13 @@ For each meaningful product change use:
 
 Where useful, mention whether something is now live, ready for release, or still being prepared.
 
-Aim for roughly **3–7 meaningful changes**, depending on the activity in the repository.
+Include each meaningful change. A quiet week can have one item.
 
 Finish with:
 
 ## In summary
 
-Give 2–3 sentences describing the overall direction of the week's work and what users or the business can now do as a result.
+Briefly describe the overall direction of the week's work and what users or the business can now do as a result.
 
 ## Writing style
 
@@ -128,6 +128,8 @@ Avoid:
 If the purpose or user impact of a change cannot be confidently determined, leave it out rather than guessing.
 
 ## Example of a good update
+
+This example is illustrative. Match its structure and plain tone. Do not copy its topics, product names or length.
 
 # Product update — 24–28 August
 

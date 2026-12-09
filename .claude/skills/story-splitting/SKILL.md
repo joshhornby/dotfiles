@@ -5,6 +5,8 @@ description: Turn broad requirements, large stories, epics, features, initiative
 
 # Story Splitting
 
+Some skills that this file names may not be installed. Use a named skill only where it is installed. Otherwise do that step yourself with the same intent.
+
 Split work so the team can deliver, test, learn, and change direction in small batches. A good split preserves a whole user-visible capability while reducing variation, uncertainty, scope, or quality level.
 
 The goal is not "make smaller tickets." The goal is **N% of the system 100% done and demonstrable**, not 100% of the system N% done.

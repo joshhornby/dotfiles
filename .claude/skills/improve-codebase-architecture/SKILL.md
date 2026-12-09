@@ -7,6 +7,8 @@ description: "Audit an existing repository or multi-module subsystem for evidenc
 
 Find the highest-value **bounded** architecture improvement rather than producing a generic cleanup list. Combine change pressure, caller burden, locality, dependency direction, testability, ownership, runtime risk, and project intent. Use deep-module design as one lens, not as a mandate to consolidate everything.
 
+Some skills that this file names may not be installed. Use a named skill only where it is installed. Otherwise do that step yourself with the same intent.
+
 Keep this skill distinct from:
 
 - `codebase-design`, which designs one selected module's responsibility and caller-facing contract;

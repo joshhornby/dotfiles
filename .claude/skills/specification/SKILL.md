@@ -5,6 +5,8 @@ description: Turn fuzzy intent into shared understanding and acceptance criteria
 
 # Specification: the Conversation Is the Product
 
+Some skills that this file names may not be installed. Use a named skill only where it is installed. Otherwise do that step yourself with the same intent.
+
 A specification is not a document. It is a conversation between stakeholders in which shared understanding gets built — and the written result is, at best, an educated guess about what is really required, refined until reality gets the deciding vote (Gorman). The value is in the *planning*, not the plan: asking an agent to "write the spec" while skipping the conversation misses the entire point. This skill exists to *force* the conversation — with you first, then between the humans who own the answers.
 
 **Where this sits**: before `story-splitting`, before `planning`, before any acceptance test exists. Its output feeds all three.

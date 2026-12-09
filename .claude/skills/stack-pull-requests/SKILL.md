@@ -5,6 +5,8 @@ description: Decide whether planned vertical implementation work should ship as 
 
 # Stack Pull Requests
 
+Some skills that this file names may not be installed. Use a named skill only where it is installed. Otherwise do that step yourself with the same intent.
+
 Use stacked pull requests as an optional **branch, review, and integration topology**, not as a substitute for vertical story splitting.
 
 Default each vertical implementation slice to one PR against trunk. Stack only when ordered branches materially improve review quality or let work continue on the same evolving baseline before lower reviews merge, without weakening testing, deployability, or comprehension.
